@@ -5,10 +5,9 @@ class Solution(object):
         :rtype: None Do not return anything, modify nums in-place instead.
         """
         
-        n = len(nums)
-        for i in range(n):
+        for i in range(len(nums)):
             if nums[i] == 0:
                 nums.append(0)
                 nums.remove(nums[i])
-                n =n -1
+    
         print(nums)
