@@ -10,5 +10,5 @@ class Solution(object):
             if nums[i] == 0:
                 nums.append(0)
                 nums.remove(nums[i])
-                n = n- 1
+                n =n -1
         print(nums)
